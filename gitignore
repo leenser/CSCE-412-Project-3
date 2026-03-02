@@ -1,0 +1,12 @@
+# Compiled files
+*.o
+loadbalancer
+
+# Mac system files
+.DS_Store
+
+# Doxygen output
+docs/
+
+# Log files
+*.log
