@@ -1,0 +1,24 @@
+\doxysection{Firewall.\+h}
+\hypertarget{_firewall_8h_source}{}\label{_firewall_8h_source}\index{include/Firewall.h@{include/Firewall.h}}
+\doxymbox{\hyperlink{_firewall_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ FIREWALL\_H}}
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ FIREWALL\_H}}
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00006}00006\ }
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00011}00011\ }
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00020}\doxymbox{\hyperlink{class_firewall}{00020}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_firewall}{Firewall}}\ \{}
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00021}00021\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00029}00029\ \ \ \ \ std::vector<std::string>\ blockedPrefixes;}
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00030}00030\ }
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00031}00031\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00036}00036\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_firewall_a92e0a92a644c810f98d0f1a749fa35d9}{addBlockedPrefix}}(\textcolor{keyword}{const}\ std::string\&\ prefix);}
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00037}00037\ }
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00043}00043\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_firewall_a4ebf2a722eab7991108526c58e388753}{isBlocked}}(\textcolor{keyword}{const}\ std::string\&\ ip)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00044}00044\ \};}
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00045}00045\ }
+\DoxyCodeLine{\Hypertarget{_firewall_8h_source_l00046}00046\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

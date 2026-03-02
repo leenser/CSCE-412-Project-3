@@ -1,0 +1,38 @@
+Added Server at 25
+Added Server at 50
+Removed Server at 434
+Removed Server at 494
+Removed Server at 577
+Removed Server at 669
+Removed Server at 752
+Removed Server at 881
+At Cycle 1000 | Servers: 6 | Queue: 306
+Removed Server at 1037
+Removed Server at 1260
+At Cycle 2000 | Servers: 4 | Queue: 210
+Removed Server at 2090
+At Cycle 3000 | Servers: 3 | Queue: 226
+Added Server at 3135
+Removed Server at 3703
+At Cycle 4000 | Servers: 3 | Queue: 203
+At Cycle 5000 | Servers: 3 | Queue: 214
+Added Server at 5946
+At Cycle 6000 | Servers: 4 | Queue: 231
+Removed Server at 6259
+At Cycle 7000 | Servers: 3 | Queue: 196
+At Cycle 8000 | Servers: 3 | Queue: 205
+Added Server at 8709
+At Cycle 9000 | Servers: 4 | Queue: 207
+Removed Server at 9060
+At Cycle 10000 | Servers: 3 | Queue: 234
+
+--Summary--
+Starting Queue Size: 1000
+Ending Queue Size: 234
+Total Completed: 4260
+Total Blocked: 0
+Scale Ups: 5
+Scale Downs: 12
+Final Servers: 3
+Processing Time Range (P): 2-11
+Streaming Time Range (S): 5-19

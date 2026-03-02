@@ -1,0 +1,35 @@
+\doxysection{Web\+Server.\+h}
+\hypertarget{_web_server_8h_source}{}\label{_web_server_8h_source}\index{include/WebServer.h@{include/WebServer.h}}
+\doxymbox{\hyperlink{_web_server_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ WEBSERVER\_H}}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ WEBSERVER\_H}}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00004}00004\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_request_8h}{Request.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00005}00005\ }
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00019}\doxymbox{\hyperlink{class_web_server}{00019}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_web_server_a7a32f0053cc9a1b70b51df7ce39d6799}{WebServer}}\ \{}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00020}00020\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00024}00024\ \ \ \ \ \textcolor{keywordtype}{bool}\ busy;}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00025}00025\ }
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00029}00029\ \ \ \ \ \textcolor{keywordtype}{int}\ remainingTime;}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00030}00030\ }
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00034}00034\ \ \ \ \ \doxymbox{\hyperlink{struct_request}{Request}}\ currentRequest;}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00035}00035\ }
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00036}00036\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00041}00041\ \ \ \ \ \doxymbox{\hyperlink{class_web_server_a7a32f0053cc9a1b70b51df7ce39d6799}{WebServer}}(\textcolor{keywordtype}{int}\ serverId);}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00042}00042\ }
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00047}00047\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_web_server_a9a382239f638ad2b1f57621a37430874}{isBusy}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00048}00048\ }
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00053}00053\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_web_server_a4b56881caf0fac2ff1c1761cd8f22cc3}{assignRequest}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{struct_request}{Request}}\&\ req);}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00054}00054\ }
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00060}00060\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_web_server_aa70cfd8749f4aee55c60e09a5f9211f7}{tick}}();}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00066}00066\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_web_server_a391cfd210e74612dc4679553a78b4a1a}{isFinished}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00067}00067\ }
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00072}00072\ \ \ \ \ \doxymbox{\hyperlink{struct_request}{Request}}\ \doxymbox{\hyperlink{class_web_server_af1a28ecb4765c04423f7eac83c111282}{getFinishedRequest}}();}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00073}00073\ \};}
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00074}00074\ }
+\DoxyCodeLine{\Hypertarget{_web_server_8h_source_l00075}00075\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

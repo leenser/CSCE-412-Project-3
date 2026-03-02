@@ -1,0 +1,52 @@
+\doxysection{Load\+Balancer.\+h}
+\hypertarget{_load_balancer_8h_source}{}\label{_load_balancer_8h_source}\index{include/LoadBalancer.h@{include/LoadBalancer.h}}
+\doxymbox{\hyperlink{_load_balancer_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ LOADBALANCER\_H}}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ LOADBALANCER\_H}}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00005}00005\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_web_server_8h}{WebServer.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00006}00006\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_request_queue_8h}{RequestQueue.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00007}00007\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_firewall_8h}{Firewall.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00008}00008\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00013}00013\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00022}\doxymbox{\hyperlink{class_load_balancer}{00022}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_load_balancer_ae0e7bc8baa4a07c7a7c676dc23583d9f}{LoadBalancer}}\ \{}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00023}00023\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00027}00027\ \ \ \ \ std::vector<WebServer*>\ servers;}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00028}00028\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00032}00032\ \ \ \ \ \doxymbox{\hyperlink{class_request_queue}{RequestQueue}}\ requestQueue;}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00033}00033\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00037}00037\ \ \ \ \ \doxymbox{\hyperlink{class_firewall}{Firewall}}\ firewall;}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00038}00038\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00042}00042\ \ \ \ \ \textcolor{keywordtype}{int}\ currentCycle;}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00043}00043\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00047}00047\ \ \ \ \ \textcolor{keywordtype}{int}\ lastScaleCycle;}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00048}00048\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00052}00052\ \ \ \ \ \textcolor{keywordtype}{int}\ restCycles;}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00053}00053\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00057}00057\ \ \ \ \ \textcolor{keywordtype}{int}\ totalCompleted;}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00058}00058\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00062}00062\ \ \ \ \ \textcolor{keywordtype}{int}\ totalBlocked;}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00063}00063\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00064}00064\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00070}00070\ \ \ \ \ \doxymbox{\hyperlink{class_load_balancer_ae0e7bc8baa4a07c7a7c676dc23583d9f}{LoadBalancer}}(\textcolor{keywordtype}{int}\ initialServers,\ \textcolor{keywordtype}{int}\ restTime);}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00071}00071\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00075}00075\ \ \ \ \ \doxymbox{\hyperlink{class_load_balancer_a69951a7bb77be7fafd4d5ad6919abd80}{\string~LoadBalancer}}();}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00076}00076\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00080}00080\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_load_balancer_ae062cec21ea2bc1f1d5fc98035c2913f}{generateRandomRequest}}();}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00081}00081\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00085}00085\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_load_balancer_a3169481515784a094f6cdbb5c2cdb702}{dispatchRequests}}();}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00086}00086\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00090}00090\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_load_balancer_af57ec1a807dfb730561443dd241947cc}{tickServers}}();}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00091}00091\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00095}00095\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_load_balancer_ac4b0313d1aeff41f2f02f57c541c7f29}{scaleIfNeeded}}();}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00096}00096\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00101}00101\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_load_balancer_a46844b847238b9a574ed68e356c8be59}{run}}(\textcolor{keywordtype}{int}\ totalCycles);}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00102}00102\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00107}00107\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_load_balancer_a16ae90b965b6f0c402438caf2d4ddb8c}{fillInitialQueue}}(\textcolor{keywordtype}{int}\ multiplier);}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00108}00108\ \};}
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00109}00109\ }
+\DoxyCodeLine{\Hypertarget{_load_balancer_8h_source_l00110}00110\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

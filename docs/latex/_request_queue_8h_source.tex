@@ -1,0 +1,28 @@
+\doxysection{Request\+Queue.\+h}
+\hypertarget{_request_queue_8h_source}{}\label{_request_queue_8h_source}\index{include/RequestQueue.h@{include/RequestQueue.h}}
+\doxymbox{\hyperlink{_request_queue_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ REQUESTQUEUE\_H}}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ REQUESTQUEUE\_H}}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <queue>}}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00005}00005\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_request_8h}{Request.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00006}00006\ }
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00011}00011\ }
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00020}\doxymbox{\hyperlink{class_request_queue}{00020}}\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_request_queue}{RequestQueue}}\ \{}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00021}00021\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00025}00025\ \ \ \ \ std::queue<Request>\ queue;}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00026}00026\ }
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00027}00027\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00032}00032\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_request_queue_a7dea435d27059338612bfd38dc83232b}{push}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{struct_request}{Request}}\&\ req);}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00033}00033\ }
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00038}00038\ \ \ \ \ \doxymbox{\hyperlink{struct_request}{Request}}\ \doxymbox{\hyperlink{class_request_queue_a46f0a411a4ae00af3712e306ea2348c6}{pop}}();}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00039}00039\ }
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00044}00044\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_request_queue_aebed8312d94713f7808ce9992bbe402b}{empty}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00045}00045\ }
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00050}00050\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_request_queue_a740fb2303eb31d5339d0f9cab7ce011e}{size}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00051}00051\ \};}
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00052}00052\ }
+\DoxyCodeLine{\Hypertarget{_request_queue_8h_source_l00053}00053\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

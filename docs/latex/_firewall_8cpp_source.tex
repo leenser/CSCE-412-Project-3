@@ -1,0 +1,21 @@
+\doxysection{Firewall.\+cpp}
+\hypertarget{_firewall_8cpp_source}{}\label{_firewall_8cpp_source}\index{src/Firewall.cpp@{src/Firewall.cpp}}
+\doxymbox{\hyperlink{_firewall_8cpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00001}00001\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_firewall_8h}{Firewall.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00002}00002\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00004}\doxymbox{\hyperlink{class_firewall_a92e0a92a644c810f98d0f1a749fa35d9}{00004}}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_firewall_a92e0a92a644c810f98d0f1a749fa35d9}{Firewall::addBlockedPrefix}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ prefix)\ \{}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00005}00005\ \ \ \ \ blockedPrefixes.push\_back(prefix);}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00006}00006\ \}}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00008}\doxymbox{\hyperlink{class_firewall_a4ebf2a722eab7991108526c58e388753}{00008}}\ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_firewall_a4ebf2a722eab7991108526c58e388753}{Firewall::isBlocked}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ ip)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00009}00009\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{const}\ \textcolor{keyword}{auto}\&\ prefix\ :\ blockedPrefixes)\ \{}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00010}00010\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (ip.find(prefix)\ ==\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00011}00011\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00012}00012\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00013}00013\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00014}00014\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_firewall_8cpp_source_l00015}00015\ \}}
+
+\end{DoxyCode}

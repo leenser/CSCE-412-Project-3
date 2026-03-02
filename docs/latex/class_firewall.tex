@@ -1,0 +1,79 @@
+\doxysection{Firewall Class Reference}
+\hypertarget{class_firewall}{}\label{class_firewall}\index{Firewall@{Firewall}}
+
+
+Represents a simple firewall that blocks requests using IP prefix matching.  
+
+
+
+
+{\ttfamily \+\#include $<$Firewall.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{class_firewall_a92e0a92a644c810f98d0f1a749fa35d9}{add\+Blocked\+Prefix}} (const std::\+string \&prefix)
+\begin{DoxyCompactList}\small\item\em Adds a blocked IP prefix to the firewall. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_firewall_a4ebf2a722eab7991108526c58e388753}{is\+Blocked}} (const std::\+string \&ip) const
+\begin{DoxyCompactList}\small\item\em Checks whether an IP address is blocked. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a simple firewall that blocks requests using IP prefix matching. 
+
+The \doxylink{class_firewall}{Firewall} stores a list of blocked IP prefixes. When a request arrives, the IP address is checked against the stored prefixes. If the IP begins with a blocked prefix, the request is rejected. 
+
+Definition at line \doxymbox{\hyperlink{_firewall_8h_source_l00020}{20}} of file \doxymbox{\hyperlink{_firewall_8h_source}{Firewall.\+h}}.
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_firewall_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_firewall_a92e0a92a644c810f98d0f1a749fa35d9}\index{Firewall@{Firewall}!addBlockedPrefix@{addBlockedPrefix}}
+\index{addBlockedPrefix@{addBlockedPrefix}!Firewall@{Firewall}}
+\doxysubsubsection{\texorpdfstring{addBlockedPrefix()}{addBlockedPrefix()}}
+{\footnotesize\ttfamily \label{class_firewall_a92e0a92a644c810f98d0f1a749fa35d9} 
+void Firewall::\+add\+Blocked\+Prefix (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{prefix}{}\end{DoxyParamCaption})}
+
+
+
+Adds a blocked IP prefix to the firewall. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em prefix} & The IP prefix to block. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \doxymbox{\hyperlink{_firewall_8cpp_source_l00004}{4}} of file \doxymbox{\hyperlink{_firewall_8cpp_source}{Firewall.\+cpp}}.
+
+\Hypertarget{class_firewall_a4ebf2a722eab7991108526c58e388753}\index{Firewall@{Firewall}!isBlocked@{isBlocked}}
+\index{isBlocked@{isBlocked}!Firewall@{Firewall}}
+\doxysubsubsection{\texorpdfstring{isBlocked()}{isBlocked()}}
+{\footnotesize\ttfamily \label{class_firewall_a4ebf2a722eab7991108526c58e388753} 
+bool Firewall::\+is\+Blocked (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{ip}{}\end{DoxyParamCaption}) const}
+
+
+
+Checks whether an IP address is blocked. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em ip} & The IP address to check. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the IP matches a blocked prefix, false otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_firewall_8cpp_source_l00008}{8}} of file \doxymbox{\hyperlink{_firewall_8cpp_source}{Firewall.\+cpp}}.
+
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+include/\+\doxymbox{\hyperlink{_firewall_8h}{Firewall.\+h}}\item 
+src/\+\doxymbox{\hyperlink{_firewall_8cpp}{Firewall.\+cpp}}\end{DoxyCompactItemize}

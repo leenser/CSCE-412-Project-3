@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+</title>
+<style>
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    background: #0e0f12;
+    color: #eaf6ff;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #5bc0eb;
+    margin-bottom: 8px;
+    font-size: 50px;
+}
+
+h2 {
+    color: #5bc0eb;
+    margin-top: 28px;
+    margin-bottom: 6px;
+}
+
+p {
+    max-width: 900px;
+}
+
+img {
+    display: block;
+    margin: 30px 0 30px 0;
+    border: 1px solid #5bc0eb;
+    max-width: 100%;
+    height: auto;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header img {
+    height: 100px;
+}
+</style>
+</head>
+<body>
+<div class="header">
+    <h1>LT Load Balancer Workflow Description</h1>
+    <img src="LTLB_logo.png" alt="LT Load Balancer Logo">
+</div>
+<p>This diagram shows how requests move through the load balancer system from input to output while servers are added or removed based on workload.</p>
+<img src="FlowChart.png" alt="Load Balancer Flowchart">
+<h2>Input and Request Generation</h2>
+<p>The system creates requests that include an incoming IP, outgoing IP, processing time, and job type. These requests represent incoming traffic.</p>
+
+<h2>Firewall Validation</h2>
+<p>Each request is checked against blocked IP ranges. Approved requests continue to the load balancer while blocked requests are dropped and logged.</p>
+
+<h2>Load Balancer and Queue Management</h2>
+<p>Approved requests are placed in a queue. The load balancer tracks the queue and sends requests to available web servers.</p>
+
+<h2>Web Server Processing</h2>
+<p>Web servers process one request at a time. Each clock cycle reduces the remaining processing time until the request finishes.</p>
+
+<h2>Dynamic Scaling Logic</h2>
+<p>If the queue grows too large, the load balancer adds a server. If the queue becomes too small, it removes a server after waiting a set number of cycles.</p>
+
+<h2>Clock Cycle Loop</h2>
+<p>These steps repeat every clock cycle until the simulation reaches the configured time limit.</p>
+
+<h2>Output and Completion</h2>
+<p>When a request is finished, the result is sent to output and recorded in the log.</p>
+</body>
+</html>

@@ -1,0 +1,129 @@
+\doxysection{Request Struct Reference}
+\hypertarget{struct_request}{}\label{struct_request}\index{Request@{Request}}
+
+
+Represents a single web request in the simulation.  
+
+
+
+
+{\ttfamily \+\#include $<$Request.\+h$>$}
+
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \doxymbox{\hyperlink{struct_request_a026538b5d27774177b27d0552d25fa13}{id}}
+\begin{DoxyCompactList}\small\item\em Unique identifier for the request. \end{DoxyCompactList}\item 
+std::\+string \doxymbox{\hyperlink{struct_request_a97abe24563b8e331e5f39ddcbb67a595}{IPAddress\+In}}
+\begin{DoxyCompactList}\small\item\em Incoming IP address of the request. \end{DoxyCompactList}\item 
+std::\+string \doxymbox{\hyperlink{struct_request_adbc2774f4124c72cb254f2a8d4b3a536}{IPAddress\+Out}}
+\begin{DoxyCompactList}\small\item\em Destination IP address for the response. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{struct_request_a24b56eba97c388a37774325ba05fc67f}{time\+Needed}}
+\begin{DoxyCompactList}\small\item\em Number of clock cycles required to process the request. \end{DoxyCompactList}\item 
+char \doxymbox{\hyperlink{struct_request_ad49a0f18615ea50f9a11cd2494c93044}{job\+Type}}
+\begin{DoxyCompactList}\small\item\em Type of job (\textquotesingle{}P\textquotesingle{} for processing, \textquotesingle{}S\textquotesingle{} for streaming). \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{struct_request_a71e43b26029e5c9919368491231395b5}{created\+Cycle}}
+\begin{DoxyCompactList}\small\item\em Clock cycle when the request was created. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a single web request in the simulation. 
+
+A \doxylink{struct_request}{Request} contains information about the incoming and outgoing IP addresses, the required processing time, the job type, and the cycle in which it was created. 
+
+Definition at line \doxymbox{\hyperlink{_request_8h_source_l00019}{19}} of file \doxymbox{\hyperlink{_request_8h_source}{Request.\+h}}.
+
+
+
+\label{doc-variable-members}
+\Hypertarget{struct_request_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{struct_request_a71e43b26029e5c9919368491231395b5}\index{Request@{Request}!createdCycle@{createdCycle}}
+\index{createdCycle@{createdCycle}!Request@{Request}}
+\doxysubsubsection{\texorpdfstring{createdCycle}{createdCycle}}
+{\footnotesize\ttfamily \label{struct_request_a71e43b26029e5c9919368491231395b5} 
+int Request::\+created\+Cycle}
+
+
+
+Clock cycle when the request was created. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_request_8h_source_l00049}{49}} of file \doxymbox{\hyperlink{_request_8h_source}{Request.\+h}}.
+
+\Hypertarget{struct_request_a026538b5d27774177b27d0552d25fa13}\index{Request@{Request}!id@{id}}
+\index{id@{id}!Request@{Request}}
+\doxysubsubsection{\texorpdfstring{id}{id}}
+{\footnotesize\ttfamily \label{struct_request_a026538b5d27774177b27d0552d25fa13} 
+int Request::\+id}
+
+
+
+Unique identifier for the request. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_request_8h_source_l00024}{24}} of file \doxymbox{\hyperlink{_request_8h_source}{Request.\+h}}.
+
+\Hypertarget{struct_request_a97abe24563b8e331e5f39ddcbb67a595}\index{Request@{Request}!IPAddressIn@{IPAddressIn}}
+\index{IPAddressIn@{IPAddressIn}!Request@{Request}}
+\doxysubsubsection{\texorpdfstring{IPAddressIn}{IPAddressIn}}
+{\footnotesize\ttfamily \label{struct_request_a97abe24563b8e331e5f39ddcbb67a595} 
+std::\+string Request::\+\+IPAddress\+In}
+
+
+
+Incoming IP address of the request. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_request_8h_source_l00029}{29}} of file \doxymbox{\hyperlink{_request_8h_source}{Request.\+h}}.
+
+\Hypertarget{struct_request_adbc2774f4124c72cb254f2a8d4b3a536}\index{Request@{Request}!IPAddressOut@{IPAddressOut}}
+\index{IPAddressOut@{IPAddressOut}!Request@{Request}}
+\doxysubsubsection{\texorpdfstring{IPAddressOut}{IPAddressOut}}
+{\footnotesize\ttfamily \label{struct_request_adbc2774f4124c72cb254f2a8d4b3a536} 
+std::\+string Request::\+\+IPAddress\+Out}
+
+
+
+Destination IP address for the response. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_request_8h_source_l00034}{34}} of file \doxymbox{\hyperlink{_request_8h_source}{Request.\+h}}.
+
+\Hypertarget{struct_request_ad49a0f18615ea50f9a11cd2494c93044}\index{Request@{Request}!jobType@{jobType}}
+\index{jobType@{jobType}!Request@{Request}}
+\doxysubsubsection{\texorpdfstring{jobType}{jobType}}
+{\footnotesize\ttfamily \label{struct_request_ad49a0f18615ea50f9a11cd2494c93044} 
+char Request::\+job\+Type}
+
+
+
+Type of job (\textquotesingle{}P\textquotesingle{} for processing, \textquotesingle{}S\textquotesingle{} for streaming). 
+
+
+
+Definition at line \doxymbox{\hyperlink{_request_8h_source_l00044}{44}} of file \doxymbox{\hyperlink{_request_8h_source}{Request.\+h}}.
+
+\Hypertarget{struct_request_a24b56eba97c388a37774325ba05fc67f}\index{Request@{Request}!timeNeeded@{timeNeeded}}
+\index{timeNeeded@{timeNeeded}!Request@{Request}}
+\doxysubsubsection{\texorpdfstring{timeNeeded}{timeNeeded}}
+{\footnotesize\ttfamily \label{struct_request_a24b56eba97c388a37774325ba05fc67f} 
+int Request::\+time\+Needed}
+
+
+
+Number of clock cycles required to process the request. 
+
+
+
+Definition at line \doxymbox{\hyperlink{_request_8h_source_l00039}{39}} of file \doxymbox{\hyperlink{_request_8h_source}{Request.\+h}}.
+
+
+
+The documentation for this struct was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+include/\+\doxymbox{\hyperlink{_request_8h}{Request.\+h}}\end{DoxyCompactItemize}

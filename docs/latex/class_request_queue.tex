@@ -1,0 +1,112 @@
+\doxysection{Request\+Queue Class Reference}
+\hypertarget{class_request_queue}{}\label{class_request_queue}\index{RequestQueue@{RequestQueue}}
+
+
+Wraps a standard queue to manage \doxylink{struct_request}{Request} objects.  
+
+
+
+
+{\ttfamily \+\#include $<$Request\+Queue.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{class_request_queue_a7dea435d27059338612bfd38dc83232b}{push}} (const \doxymbox{\hyperlink{struct_request}{Request}} \&req)
+\begin{DoxyCompactList}\small\item\em Adds a request to the queue. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{struct_request}{Request}} \doxymbox{\hyperlink{class_request_queue_a46f0a411a4ae00af3712e306ea2348c6}{pop}} ()
+\begin{DoxyCompactList}\small\item\em Removes and returns the next request in the queue. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_request_queue_aebed8312d94713f7808ce9992bbe402b}{empty}} () const
+\begin{DoxyCompactList}\small\item\em Checks if the queue is empty. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_request_queue_a740fb2303eb31d5339d0f9cab7ce011e}{size}} () const
+\begin{DoxyCompactList}\small\item\em Returns the number of requests currently in the queue. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Wraps a standard queue to manage \doxylink{struct_request}{Request} objects. 
+
+The \doxylink{class_request_queue}{Request\+Queue} provides basic queue operations such as adding, removing, and checking the number of requests waiting to be processed by the load balancer. 
+
+Definition at line \doxymbox{\hyperlink{_request_queue_8h_source_l00020}{20}} of file \doxymbox{\hyperlink{_request_queue_8h_source}{Request\+Queue.\+h}}.
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_request_queue_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_request_queue_aebed8312d94713f7808ce9992bbe402b}\index{RequestQueue@{RequestQueue}!empty@{empty}}
+\index{empty@{empty}!RequestQueue@{RequestQueue}}
+\doxysubsubsection{\texorpdfstring{empty()}{empty()}}
+{\footnotesize\ttfamily \label{class_request_queue_aebed8312d94713f7808ce9992bbe402b} 
+bool Request\+Queue::\+empty (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Checks if the queue is empty. 
+
+\begin{DoxyReturn}{Returns}
+True if the queue contains no requests. 
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_request_queue_8cpp_source_l00013}{13}} of file \doxymbox{\hyperlink{_request_queue_8cpp_source}{Request\+Queue.\+cpp}}.
+
+\Hypertarget{class_request_queue_a46f0a411a4ae00af3712e306ea2348c6}\index{RequestQueue@{RequestQueue}!pop@{pop}}
+\index{pop@{pop}!RequestQueue@{RequestQueue}}
+\doxysubsubsection{\texorpdfstring{pop()}{pop()}}
+{\footnotesize\ttfamily \label{class_request_queue_a46f0a411a4ae00af3712e306ea2348c6} 
+\doxymbox{\hyperlink{struct_request}{Request}} Request\+Queue::\+pop (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Removes and returns the next request in the queue. 
+
+\begin{DoxyReturn}{Returns}
+The next \doxylink{struct_request}{Request} object. 
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_request_queue_8cpp_source_l00007}{7}} of file \doxymbox{\hyperlink{_request_queue_8cpp_source}{Request\+Queue.\+cpp}}.
+
+\Hypertarget{class_request_queue_a7dea435d27059338612bfd38dc83232b}\index{RequestQueue@{RequestQueue}!push@{push}}
+\index{push@{push}!RequestQueue@{RequestQueue}}
+\doxysubsubsection{\texorpdfstring{push()}{push()}}
+{\footnotesize\ttfamily \label{class_request_queue_a7dea435d27059338612bfd38dc83232b} 
+void Request\+Queue::\+push (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{struct_request}{Request}} \&}]{req}{}\end{DoxyParamCaption})}
+
+
+
+Adds a request to the queue. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em req} & The \doxylink{struct_request}{Request} to be added. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \doxymbox{\hyperlink{_request_queue_8cpp_source_l00003}{3}} of file \doxymbox{\hyperlink{_request_queue_8cpp_source}{Request\+Queue.\+cpp}}.
+
+\Hypertarget{class_request_queue_a740fb2303eb31d5339d0f9cab7ce011e}\index{RequestQueue@{RequestQueue}!size@{size}}
+\index{size@{size}!RequestQueue@{RequestQueue}}
+\doxysubsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily \label{class_request_queue_a740fb2303eb31d5339d0f9cab7ce011e} 
+int Request\+Queue::\+size (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Returns the number of requests currently in the queue. 
+
+\begin{DoxyReturn}{Returns}
+The size of the queue. 
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_request_queue_8cpp_source_l00017}{17}} of file \doxymbox{\hyperlink{_request_queue_8cpp_source}{Request\+Queue.\+cpp}}.
+
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+include/\+\doxymbox{\hyperlink{_request_queue_8h}{Request\+Queue.\+h}}\item 
+src/\+\doxymbox{\hyperlink{_request_queue_8cpp}{Request\+Queue.\+cpp}}\end{DoxyCompactItemize}

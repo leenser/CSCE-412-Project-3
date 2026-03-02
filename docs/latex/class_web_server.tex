@@ -1,0 +1,154 @@
+\doxysection{Web\+Server Class Reference}
+\hypertarget{class_web_server}{}\label{class_web_server}\index{WebServer@{WebServer}}
+
+
+Represents a single server that processes one request at a time.  
+
+
+
+
+{\ttfamily \+\#include $<$Web\+Server.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_web_server_a7a32f0053cc9a1b70b51df7ce39d6799}{Web\+Server}} (int server\+Id)
+\begin{DoxyCompactList}\small\item\em Constructs a \doxylink{class_web_server}{Web\+Server} instance. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_web_server_a9a382239f638ad2b1f57621a37430874}{is\+Busy}} () const
+\begin{DoxyCompactList}\small\item\em Checks whether the server is currently busy. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_web_server_a4b56881caf0fac2ff1c1761cd8f22cc3}{assign\+Request}} (const \doxymbox{\hyperlink{struct_request}{Request}} \&req)
+\begin{DoxyCompactList}\small\item\em Assigns a new request to the server. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_web_server_aa70cfd8749f4aee55c60e09a5f9211f7}{tick}} ()
+\begin{DoxyCompactList}\small\item\em Advances processing by one clock cycle. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_web_server_a391cfd210e74612dc4679553a78b4a1a}{is\+Finished}} () const
+\begin{DoxyCompactList}\small\item\em Checks whether the current request has finished processing. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{struct_request}{Request}} \doxymbox{\hyperlink{class_web_server_af1a28ecb4765c04423f7eac83c111282}{get\+Finished\+Request}} ()
+\begin{DoxyCompactList}\small\item\em Returns the completed request. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a single server that processes one request at a time. 
+
+A \doxylink{class_web_server}{Web\+Server} can be either busy or idle. When assigned a request, it processes the request over multiple clock cycles by decrementing its remaining processing time until completion. 
+
+Definition at line \doxymbox{\hyperlink{_web_server_8h_source_l00019}{19}} of file \doxymbox{\hyperlink{_web_server_8h_source}{Web\+Server.\+h}}.
+
+
+
+\label{doc-constructors}
+\Hypertarget{class_web_server_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_web_server_a7a32f0053cc9a1b70b51df7ce39d6799}\index{WebServer@{WebServer}!WebServer@{WebServer}}
+\index{WebServer@{WebServer}!WebServer@{WebServer}}
+\doxysubsubsection{\texorpdfstring{WebServer()}{WebServer()}}
+{\footnotesize\ttfamily \label{class_web_server_a7a32f0053cc9a1b70b51df7ce39d6799} 
+Web\+Server::\+\+Web\+Server (\begin{DoxyParamCaption}\item[{int}]{server\+Id}{}\end{DoxyParamCaption})}
+
+
+
+Constructs a \doxylink{class_web_server}{Web\+Server} instance. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em server\+Id} & Identifier for the server (not currently stored). \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \doxymbox{\hyperlink{_web_server_8cpp_source_l00003}{3}} of file \doxymbox{\hyperlink{_web_server_8cpp_source}{Web\+Server.\+cpp}}.
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_web_server_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_web_server_a4b56881caf0fac2ff1c1761cd8f22cc3}\index{WebServer@{WebServer}!assignRequest@{assignRequest}}
+\index{assignRequest@{assignRequest}!WebServer@{WebServer}}
+\doxysubsubsection{\texorpdfstring{assignRequest()}{assignRequest()}}
+{\footnotesize\ttfamily \label{class_web_server_a4b56881caf0fac2ff1c1761cd8f22cc3} 
+void Web\+Server::\+assign\+Request (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{struct_request}{Request}} \&}]{req}{}\end{DoxyParamCaption})}
+
+
+
+Assigns a new request to the server. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em req} & The request to process. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \doxymbox{\hyperlink{_web_server_8cpp_source_l00010}{10}} of file \doxymbox{\hyperlink{_web_server_8cpp_source}{Web\+Server.\+cpp}}.
+
+\Hypertarget{class_web_server_af1a28ecb4765c04423f7eac83c111282}\index{WebServer@{WebServer}!getFinishedRequest@{getFinishedRequest}}
+\index{getFinishedRequest@{getFinishedRequest}!WebServer@{WebServer}}
+\doxysubsubsection{\texorpdfstring{getFinishedRequest()}{getFinishedRequest()}}
+{\footnotesize\ttfamily \label{class_web_server_af1a28ecb4765c04423f7eac83c111282} 
+\doxymbox{\hyperlink{struct_request}{Request}} Web\+Server::\+get\+Finished\+Request (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Returns the completed request. 
+
+\begin{DoxyReturn}{Returns}
+The finished \doxylink{struct_request}{Request} object. 
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_web_server_8cpp_source_l00029}{29}} of file \doxymbox{\hyperlink{_web_server_8cpp_source}{Web\+Server.\+cpp}}.
+
+\Hypertarget{class_web_server_a9a382239f638ad2b1f57621a37430874}\index{WebServer@{WebServer}!isBusy@{isBusy}}
+\index{isBusy@{isBusy}!WebServer@{WebServer}}
+\doxysubsubsection{\texorpdfstring{isBusy()}{isBusy()}}
+{\footnotesize\ttfamily \label{class_web_server_a9a382239f638ad2b1f57621a37430874} 
+bool Web\+Server::\+is\+Busy (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Checks whether the server is currently busy. 
+
+\begin{DoxyReturn}{Returns}
+True if the server is processing a request. 
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_web_server_8cpp_source_l00006}{6}} of file \doxymbox{\hyperlink{_web_server_8cpp_source}{Web\+Server.\+cpp}}.
+
+\Hypertarget{class_web_server_a391cfd210e74612dc4679553a78b4a1a}\index{WebServer@{WebServer}!isFinished@{isFinished}}
+\index{isFinished@{isFinished}!WebServer@{WebServer}}
+\doxysubsubsection{\texorpdfstring{isFinished()}{isFinished()}}
+{\footnotesize\ttfamily \label{class_web_server_a391cfd210e74612dc4679553a78b4a1a} 
+bool Web\+Server::\+is\+Finished (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Checks whether the current request has finished processing. 
+
+\begin{DoxyReturn}{Returns}
+True if processing is complete. 
+\end{DoxyReturn}
+
+
+Definition at line \doxymbox{\hyperlink{_web_server_8cpp_source_l00025}{25}} of file \doxymbox{\hyperlink{_web_server_8cpp_source}{Web\+Server.\+cpp}}.
+
+\Hypertarget{class_web_server_aa70cfd8749f4aee55c60e09a5f9211f7}\index{WebServer@{WebServer}!tick@{tick}}
+\index{tick@{tick}!WebServer@{WebServer}}
+\doxysubsubsection{\texorpdfstring{tick()}{tick()}}
+{\footnotesize\ttfamily \label{class_web_server_aa70cfd8749f4aee55c60e09a5f9211f7} 
+void Web\+Server::\+tick (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Advances processing by one clock cycle. 
+
+Decrements the remaining processing time if the server is busy. 
+
+Definition at line \doxymbox{\hyperlink{_web_server_8cpp_source_l00016}{16}} of file \doxymbox{\hyperlink{_web_server_8cpp_source}{Web\+Server.\+cpp}}.
+
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+include/\+\doxymbox{\hyperlink{_web_server_8h}{Web\+Server.\+h}}\item 
+src/\+\doxymbox{\hyperlink{_web_server_8cpp}{Web\+Server.\+cpp}}\end{DoxyCompactItemize}
